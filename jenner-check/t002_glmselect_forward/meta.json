@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_glmselect_forward",
+  "source_file": "SaS project 2.sas",
+  "source_blob_sha": "bf66f69a09282f1334c834f0f6d14387a3fb99c2",
+  "source_commit": "eb359e12da5aa73178119f3fd5d31c7469e19db3",
+  "notes": "The cleaning DATA steps plus the PROC GLMSELECT linear model with all eight CLASS variables; 90 sample rows replace vehicles.csv."
+}

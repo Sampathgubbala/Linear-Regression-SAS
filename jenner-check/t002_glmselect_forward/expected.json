@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-28T06:34:21.829405Z",
+  "_captured_run_id": "r_9babd5254cbb4e778ff6e0a18dcb6c7c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.DATA3 has 90 observations and 13 variables.",
+    "NOTE: PROCEDURE GLMSELECT used (Total process time):"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

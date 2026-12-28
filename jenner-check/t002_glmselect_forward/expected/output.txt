@@ -1,0 +1,86 @@
+                                                   Linear Regression               06:34 Monday, December 28, 2026     1
+
+                                                The GLMSELECT Procedure
+
+
+                                                   Model Information          
+
+                                         Data Set                   WORK.DATA3
+                                         Dependent Variable         price     
+                                         Selection Method           Stepwise  
+                                         Select Criterion           SBC       
+                                         Stop Criterion             SBC       
+                                         Effect Hierarchy Enforced  None      
+
+                                         Number of Observations Read        90
+                                         Number of Observations Used        90
+
+                                                Class Level Information                  
+
+                              Class           Levels  Values                             
+                              ------------  --------  -----------------------------------
+                              manufacturer         5  bmw chevrolet ford honda toyota    
+                              fuel                 3  diesel gas hybrid                  
+                              transmission         2           1          2              
+                              type                 4  SUV coupe sedan truck              
+                              cylinders            3  4 cylinders 6 cylinders 8 cylinders
+                              condition2           1  salvage                            
+                              title_status         3  clean rebuilt salvage              
+                              drive                3    10   20   30                     
+
+                                                       Dimensions          
+
+                                             Number of Effects           11
+                                             Number of Parameters        27
+
+                                               Stepwise Selection Summary                               
+
+                    Step  Effect Entered  Effect Removed  Number Effects In  Number Parms In         SBC
+                --------  --------------  --------------  -----------------  ---------------  ----------
+                       0  Intercept                                       1                1   1560.5566
+                       1  age                                             2                2   1441.5794
+                       2  odometer                                        3                3  1319.4073*
+
+                                              * Optimal Value of Criterion
+
+                               Selection stopped at a local minimum of the SBC criterion.
+
+                                                     Stop Details                          
+
+                            Candidate For  Effect      Candidate SBC            Compare SBC
+                            -------------  ----------  -------------  --------  -----------
+                            Entry          condition2      1319.4073     <        1319.4073
+                            Removal        odometer        1441.5794     >        1319.4073
+
+                                                     Selected Model                      
+
+                               The selected model is the model at the last step (Step 2).
+                               Effects: Intercept odometer age                           
+
+                                                  Analysis of Variance                      
+
+                            Source                 DF  Sum of Squares  Mean Square   F Value
+                            ---------------  --------  --------------  -----------  --------
+                            Model                   2      2723667378   1361833689    657.28
+                            Error                  87       180257492      2071925          
+                            Corrected Total        89      2903924870                       
+
+                                               Root MSE        1439.41835
+                                               Dependent Mean  9283.58889
+                                               R-Square            0.9379
+                                               Adj R-Sq            0.9365
+                                               AIC             1403.90785
+                                               AICC            1404.37844
+                                               SBC             1319.40728
+
+                                                  Parameter Estimates                    
+
+                               Parameter        DF     Estimate  Standard Error   t Value
+                               ---------  --------  -----------  --------------  --------
+                               Intercept         1       -20192     2432.164920     -8.30
+                               odometer          1     0.043998        0.002685     16.38
+                               age               1  -835.626065       25.889331    -32.28
+
+
+Output Design Matrix Dataset: WORK.DATA4_LI
+

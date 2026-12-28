@@ -1,0 +1,210 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /* Sample rows standing in for vehicles.csv (same columns as the PROC IMPORT result) */
+4          data work.vehicles3;
+5            infile datalines dsd truncover;
+6            length manufacturer $12 condition $12 cylinders $12 fuel $8 title_status $8 transmission $10 drive $4 type $6 paint_color $6;
+7            input price year manufacturer condition cylinders fuel odometer title_status transmission drive type paint_color;
+8          datalines;
+99         ;
+100        run;
+
+NOTE: The data set WORK.VEHICLES3 has 90 observations and 12 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+101
+102        data data3;
+103        set work.vehicles3;
+104        run;
+
+NOTE: There were 90 observations read from the data set WORK.VEHICLES3.
+NOTE: The data set WORK.DATA3 has 90 observations and 12 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+105        data data3;
+106        set data3;
+107        if price = 0 then delete;
+108        run;
+
+NOTE: There were 90 observations read from the data set WORK.DATA3.
+NOTE: The data set WORK.DATA3 has 90 observations and 12 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+109        data data3;
+110        set data3;
+111        if price > 59900 then delete;
+112        run;
+
+NOTE: There were 90 observations read from the data set WORK.DATA3.
+NOTE: The data set WORK.DATA3 has 90 observations and 12 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+113        data data3;
+114        set data3;
+115        if year = 1900 then delete;
+116        run;
+
+NOTE: There were 90 observations read from the data set WORK.DATA3.
+NOTE: The data set WORK.DATA3 has 90 observations and 12 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+117        data data3;
+118        set data3;
+119        if odometer > 408765 then delete;
+120        run;
+
+NOTE: There were 90 observations read from the data set WORK.DATA3.
+NOTE: The data set WORK.DATA3 has 90 observations and 12 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+121        data data3;
+122        set data3;
+123        if odometer ne . then do; odometer = 1000000-odometer; end;
+124        run;
+
+NOTE: There were 90 observations read from the data set WORK.DATA3.
+NOTE: The data set WORK.DATA3 has 90 observations and 12 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+125        data data3;
+126        set data3;
+127        if title_status = "parts" then delete;
+128        run;
+
+NOTE: There were 90 observations read from the data set WORK.DATA3.
+NOTE: The data set WORK.DATA3 has 90 observations and 12 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+129        data data3;
+130        set data3;
+131        if manufacturer = " " then delete;
+132        run;
+
+NOTE: There were 90 observations read from the data set WORK.DATA3.
+NOTE: The data set WORK.DATA3 has 90 observations and 12 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+133        data data3;
+134        set data3;
+135        if odometer = 0 then delete;
+136        run;
+
+NOTE: There were 90 observations read from the data set WORK.DATA3.
+NOTE: The data set WORK.DATA3 has 90 observations and 12 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+137        data data3;
+138        set data3;
+139        if odometer < 50000 then condition2='excellent';
+140        else if odometer > 50000 and odometer < 95515 then condition2='good';
+141        else if odometer > 95514 and odometer < 139584 then condition2='fair';
+142        else condition2 ='salvage';
+143        run;
+
+NOTE: There were 90 observations read from the data set WORK.DATA3.
+NOTE: The data set WORK.DATA3 has 90 observations and 13 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+144        data data3;
+145        	set data3;
+146        	age = 2021-year;
+147        	drop year;
+148        run;
+
+NOTE: There were 90 observations read from the data set WORK.DATA3.
+NOTE: The data set WORK.DATA3 has 90 observations and 13 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+149        data data3;
+150        set data3;
+151        if age = 0 then delete;
+152        run;
+
+NOTE: There were 90 observations read from the data set WORK.DATA3.
+NOTE: The data set WORK.DATA3 has 90 observations and 13 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+153        data data3;
+154        set data3;
+155        if transmission = 'automatic' then transmission=1;
+156        else if transmission = 'manual' then transmission=2;
+157        else transmission= 1;
+158        run;
+NOTE: Numeric values have been converted to character values at the places given by: (Line):(Column).
+      155:49   156:51   157:20
+
+NOTE: There were 90 observations read from the data set WORK.DATA3.
+NOTE: The data set WORK.DATA3 has 90 observations and 13 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+159        data data3;
+160        set data3;
+161        if drive = '4wd' then drive=30;
+162        else if drive = 'rwd' then drive=20;
+163        else if drive = 'fwd' then drive=10;
+164        else drive= 20;
+165        run;
+NOTE: Numeric values have been converted to character values at the places given by: (Line):(Column).
+      161:29   162:34   163:34   164:13
+
+NOTE: There were 90 observations read from the data set WORK.DATA3.
+NOTE: The data set WORK.DATA3 has 90 observations and 13 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+166        proc glmselect data=data3 outdesign=data4_li;
+167        	class manufacturer fuel transmission type cylinders condition2 title_status drive ;
+168        	linear: model price = manufacturer fuel transmission cylinders type condition2 title_status drive odometer age;
+169        	title "Linear Regression";
+170        	run;
+NOTE: The data set WORK.DATA4_LI has 90 observations and 4 variables.
+NOTE: PROCEDURE GLMSELECT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
