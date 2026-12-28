@@ -1,0 +1,312 @@
+                                                   The Jenner System               06:34 Monday, December 28, 2026     1
+
+                                                   The FREQ Procedure
+
+                                                                 Cumulative    Cumulative
+                              fuel      Frequency     Percent     Frequency      Percent
+                              -----------------------------------------------------------
+                              diesel          31       34.44            31        34.44
+                              gas             29       32.22            60        66.67
+                              hybrid          30       33.33            90       100.00
+
+                                                                    Cumulative    Cumulative
+                           title_status    Frequency     Percent     Frequency      Percent
+                           -----------------------------------------------------------------
+                           clean                 29       32.22            29        32.22
+                           rebuilt               30       33.33            59        65.56
+                           salvage               31       34.44            90       100.00
+
+                                                                    Cumulative    Cumulative
+                           transmission    Frequency     Percent     Frequency      Percent
+                           -----------------------------------------------------------------
+                                    1            63       70.00            63        70.00
+                                    2            27       30.00            90       100.00
+
+                                                                    Cumulative    Cumulative
+                           manufacturer    Frequency     Percent     Frequency      Percent
+                           -----------------------------------------------------------------
+                           bmw                   27       30.00            27        30.00
+                           chevrolet             13       14.44            40        44.44
+                           ford                  18       20.00            58        64.44
+                           honda                 16       17.78            74        82.22
+                           toyota                16       17.78            90       100.00
+
+                                                                   Cumulative    Cumulative
+                             condition    Frequency     Percent     Frequency      Percent
+                             --------------------------------------------------------------
+                             excellent          21       23.33            21        23.33
+                             fair               24       26.67            45        50.00
+                             good               21       23.33            66        73.33
+                             like new           24       26.67            90       100.00
+
+                                                                    Cumulative    Cumulative
+                            cylinders      Frequency     Percent     Frequency      Percent
+                            ----------------------------------------------------------------
+                            4 cylinders          25       27.78            25        27.78
+                            6 cylinders          40       44.44            65        72.22
+                            8 cylinders          25       27.78            90       100.00
+
+                                                                 Cumulative    Cumulative
+                               drive    Frequency     Percent     Frequency      Percent
+                               ----------------------------------------------------------
+                               4wd            36       40.00            36        40.00
+                               fwd            28       31.11            64        71.11
+                               rwd            26       28.89            90       100.00
+
+                                                                 Cumulative    Cumulative
+                               type     Frequency     Percent     Frequency      Percent
+                               ----------------------------------------------------------
+                               SUV            20       22.22            20        22.22
+                               coupe          26       28.89            46        51.11
+                               sedan          25       27.78            71        78.89
+                               truck          19       21.11            90       100.00
+
+                                                                    Cumulative    Cumulative
+                            paint_color    Frequency     Percent     Frequency      Percent
+                            ----------------------------------------------------------------
+                            black                18       20.00            18        20.00
+                            blue                 29       32.22            47        52.22
+                            red                  21       23.33            68        75.56
+                            white                22       24.44            90       100.00
+                                                   The Jenner System               06:34 Monday, December 28, 2026     2
+
+                                                   The CORR Procedure
+
+                                          3  Variables:  price    odometer age
+
+
+                                                   Simple Statistics
+
+                Variable         N          Mean      Std Dev        Median       Minimum       Maximum
+
+                price           90    9283.58889   5712.12476    8794.50000    1500.00000   23685.00000
+                odometer        90  896157.87778  56818.88425  900214.50000  801944.00000  991981.00000
+                age             90      11.91111      5.89352      12.00000       2.00000      21.00000
+
+
+                                        Pearson Correlation Coefficients, N = 90
+                                              Prob > |r| under H0: Rho=0
+
+                                                    price      odometer           age
+
+                                   price          1.00000       0.44115      -0.86394
+                                                                 <.0001        <.0001
+
+                                   odometer       0.44115       1.00000      -0.00406
+                                                   <.0001                      0.9697
+
+                                   age           -0.86394      -0.00406       1.00000
+                                                   <.0001        0.9697
+
+
+                                       Spearman Correlation Coefficients, N = 90
+                                              Prob > |r| under H0: Rho=0
+
+                                                    price      odometer           age
+
+                                   price          1.00000       0.42618      -0.86588
+                                                                 <.0001        <.0001
+
+                                   odometer       0.42618       1.00000      -0.00965
+                                                   <.0001                      0.9281
+
+                                   age           -0.86588      -0.00965       1.00000
+                                                   <.0001        0.9281
+                                                   The Jenner System               06:34 Monday, December 28, 2026     3
+
+                                    odometer_    odometer_    odometer_    odometer_    odometer_    odometer_
+         Obs    _TYPE_    _FREQ_       Min           P1          P25          P50          P75          Max
+
+          1        0        90        801944       801944       840345       899962       941268       991981
+
+                                                   The Jenner System               06:34 Monday, December 28, 2026     4
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  log_price
+
+                                                        Moments
+
+                            N                          90    Sum Weights                 90
+                            Mean                8.8808446    Sum Observations    799.276014
+                            Std Deviation      0.79960881    Variance            0.63937424
+                            Skewness             -0.72889    Kurtosis            -0.4867303
+                            Uncorrected SS     7155.15037    Corrected SS        56.9043078
+                            Coeff Variation    9.00374732    Std Error Mean      0.08428617
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     8.880845     Std Deviation            0.79961
+                                 Median   9.081859     Variance                 0.63937
+                                 Mode     7.313220     Range                    2.75938
+                                                       Interquartile Range      1.02977
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  105.3654    Pr > |t|    <.0001
+                                    Sign           M        45    Pr >= |M|   <.0001
+                                    Signed Rank    S    2047.5    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                Level          Quantile
+
+                                                100% Max       10.07260
+                                                99%            10.07260
+                                                95%             9.89787
+                                                90%             9.73582
+                                                75% Q3          9.52573
+                                                50% Median      9.08186
+                                                25% Q1          8.49597
+                                                10%             7.31322
+                                                5%              7.31322
+                                                1%              7.31322
+                                                0% Min          7.31322
+
+
+                                                  Extreme Observations
+ 
+                                      ------Lowest-----        ------Highest-----
+ 
+                                         Value      Obs            Value      Obs
+
+                                       7.31322       89          9.89787        1
+                                       7.31322       85          9.94468       64
+                                       7.31322       82          9.96463       40
+                                       7.31322       70          9.99766       67
+                                       7.31322       63         10.07260       60
+
+
+                                                   The Jenner System               06:34 Monday, December 28, 2026     5
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  log_age
+
+                                                        Moments
+
+                            N                          90    Sum Weights                 90
+                            Mean               2.29761986    Sum Observations    206.785787
+                            Std Deviation      0.68029145    Variance            0.46279645
+                            Skewness            -1.047319    Kurtosis            0.13666562
+                            Uncorrected SS     516.304015    Corrected SS        41.1888841
+                            Coeff Variation    29.6085292    Std Error Mean      0.07170901
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     2.297620     Std Deviation            0.68029
+                                 Median   2.484907     Variance                 0.46280
+                                 Mode     2.772589     Range                    2.35138
+                                                       Interquartile Range      0.82668
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  32.04088    Pr > |t|    <.0001
+                                    Sign           M        45    Pr >= |M|   <.0001
+                                    Signed Rank    S    2047.5    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                Level          Quantile
+
+                                                100% Max       3.044522
+                                                99%            3.044522
+                                                95%            3.044522
+                                                90%            2.995732
+                                                75% Q3         2.772589
+                                                50% Median     2.484907
+                                                25% Q1         1.945910
+                                                10%            1.098612
+                                                5%             0.693147
+                                                1%             0.693147
+                                                0% Min         0.693147
+
+
+                                                  Extreme Observations
+ 
+                                      ------Lowest------        -----Highest-----
+ 
+                                          Value      Obs           Value      Obs
+
+                                       0.693147       67         3.04452       35
+                                       0.693147       60         3.04452       50
+                                       0.693147       40         3.04452       56
+                                       0.693147       12         3.04452       86
+                                       0.693147        6         3.04452       89
+
+
+                                                   The Jenner System               06:34 Monday, December 28, 2026     6
+
+                                                The UNIVARIATE Procedure
+                                                Variable:  log_odometer
+
+                                                        Moments
+
+                            N                          90    Sum Weights                 90
+                            Mean               13.7038744    Sum Observations     1233.3487
+                            Std Deviation      0.06364366    Variance            0.00405052
+                            Skewness            -0.108049    Kurtosis            -1.2224426
+                            Uncorrected SS     16902.0162    Corrected SS        0.36049587
+                            Coeff Variation    0.46442092    Std Error Mean      0.00670863
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     13.70387     Std Deviation            0.06364
+                                 Median   13.71039     Variance                 0.00405
+                                 Mode       .          Range                    0.21267
+                                                       Interquartile Range      0.11342
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  2042.723    Pr > |t|    <.0001
+                                    Sign           M        45    Pr >= |M|   <.0001
+                                    Signed Rank    S    2047.5    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max       13.8075
+                                                 99%            13.8075
+                                                 95%            13.8029
+                                                 90%            13.7898
+                                                 75% Q3         13.7550
+                                                 50% Median     13.7104
+                                                 25% Q1         13.6416
+                                                 10%            13.6139
+                                                 5%             13.6065
+                                                 1%             13.5948
+                                                 0% Min         13.5948
+
+
+                                                  Extreme Observations
+ 
+                                       ------Lowest-----        -----Highest-----
+ 
+                                          Value      Obs           Value      Obs
+
+                                        13.5948       46         13.8029       60
+                                        13.5955       48         13.8031       67
+                                        13.5987       87         13.8037       78
+                                        13.6045       37         13.8072       71
+                                        13.6065       15         13.8075       64
+
